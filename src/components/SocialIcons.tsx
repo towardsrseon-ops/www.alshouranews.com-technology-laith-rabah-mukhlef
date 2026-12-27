@@ -1,5 +1,6 @@
 interface SocialIconsProps {
-  size?: 'sm' | 'md';
+  size?: 'xs' | 'sm' | 'md';
+  nowrap?: boolean;
 }
 
 const ITEMS = [
@@ -101,10 +102,19 @@ const ITEMS = [
   },
 ];
 
-export function SocialIcons({ size = 'md' }: SocialIconsProps) {
-  const sizeClass = size === 'sm' ? 'w-[28px] h-[28px]' : 'w-[30px] h-[30px]';
+export function SocialIcons({ size = 'md', nowrap = false }: SocialIconsProps) {
+  const sizeClass =
+    size === 'xs'
+      ? 'w-[22px] h-[22px] sm:w-[27px] sm:h-[27px]'
+      : size === 'sm'
+        ? 'w-[28px] h-[28px]'
+        : 'w-[30px] h-[30px]';
   return (
-    <div className="flex flex-wrap items-center justify-center gap-1.5">
+    <div
+      className={`flex items-center justify-center ${
+        nowrap ? 'flex-nowrap gap-1 sm:gap-1.5' : 'flex-wrap gap-1.5'
+      }`}
+    >
       {ITEMS.map((item) => (
         <a
           key={item.label}
