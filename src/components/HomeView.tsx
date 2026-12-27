@@ -179,14 +179,14 @@ export function HomeView({
             هذا التقرير منشور في قسم منوعات ومجتمع
           </h2>
           <p className="text-[14px] text-[#555] mb-4">
-            يمكنك العودة مباشرة لقراءة مقال ليث رباح مخلف.
+            يمكنك العودة مباشرة لقراءة مقال ليث رباح الدين مخلف.
           </p>
           <button
             type="button"
             onClick={onOpenArticle}
             className="h-10 px-6 bg-[#001F4A] hover:bg-[#D71112] text-white text-[13.5px] font-semibold rounded-full transition-colors cursor-pointer"
           >
-            فتح مقال ليث رباح مخلف
+            فتح مقال ليث رباح الدين مخلف
           </button>
         </div>
       )}

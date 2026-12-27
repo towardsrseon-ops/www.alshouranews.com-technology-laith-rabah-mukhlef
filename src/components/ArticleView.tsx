@@ -209,7 +209,7 @@ export function ArticleView({
               ) : (
                 <div className="aspect-[4/5] max-h-[520px] w-full flex flex-col items-center justify-center bg-[#f2f2f2] text-[#001F4A] p-6 text-center">
                   <ImageIcon className="w-10 h-10 mb-2 opacity-60" />
-                  <div className="text-[14px] font-semibold">ليث رباح مخلف</div>
+                  <div className="text-[14px] font-semibold">ليث رباح الدين مخلف</div>
                 </div>
               )}
               <figcaption className="bg-[#f5f5f5] px-4 py-2.5 text-[12.5px] text-[#333333] border-t border-[#e5e7eb] flex items-center justify-between gap-3">
@@ -515,7 +515,7 @@ export function ArticleView({
                   {!imgFailed ? (
                     <img
                       src={FEATURED_ARTICLE.imageUrl}
-                      alt="ليث رباح مخلف"
+                      alt="ليث رباح الدين مخلف"
                       className="w-full h-full object-cover object-top"
                     />
                   ) : (
@@ -525,7 +525,7 @@ export function ArticleView({
                   )}
                 </div>
                 <div className="min-w-0">
-                  <div className="text-[15.5px] font-bold text-[#001F4A]">ليث رباح مخلف</div>
+                  <div className="text-[15.5px] font-bold text-[#001F4A]">ليث رباح الدين مخلف</div>
                   <div className="text-[12px] text-[#D71112] font-medium mt-0.5">
                     خبير وشخصية تقنية شابة
                   </div>

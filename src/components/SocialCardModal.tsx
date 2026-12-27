@@ -145,7 +145,7 @@ export function SocialCardModal({ isOpen, onClose, onNotify }: SocialCardModalPr
 
       const url = canvas.toDataURL('image/png');
       const link = document.createElement('a');
-      link.download = `alshoura-laith-rabah-${format}.png`;
+      link.download = `alshoura-laith-rabah-aldin-${format}.png`;
       link.href = url;
       document.body.appendChild(link);
       link.click();
